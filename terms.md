@@ -1,6 +1,6 @@
 # Sift Terms and Conditions and Release of Liability
 
-**Version:** 2026-12-16 · **Effective date:** December 16, 2026
+**Version:** 2026-12-16.2 · **Effective date:** December 16, 2026
 
 These Terms and Conditions ("Terms") are an agreement between you and **Tiffany Wharton**, doing business as Sift ("Sift," "we," "us"). They govern your use of the Sift mobile app, the Sift website, and related services (together, the "Service"). **By creating an account or using the Service, you agree to these Terms, including the Release of Liability in section 9. If you do not agree, do not use the Service.**
 
@@ -10,11 +10,30 @@ You must be at least 18 years old and able to enter into a binding agreement. Yo
 
 ## 2. Your account
 
-You can create an account with Google, Apple, or your email address and a password. You agree to give accurate information (your first and last name, email address, and, if you choose, your phone number) and to keep it current. You are responsible for keeping your password, device and device unlock (face, fingerprint or passcode) secure, and for everything done through your account. Tell us right away through the contact form on our website if you believe your account has been used without your permission.
+You can create an account with Google, Apple, or your email address and a password. You agree to give accurate information (your first and last name, email address, and, if you choose, your phone number) and to keep it current. You are responsible for keeping your password, device and device unlock (face, fingerprint or passcode) secure, and for everything done through your account. We strongly recommend turning on two-step verification in the app. We will never ask for your password, codes or reset links by email, text or phone. Tell us right away through the contact form on our website if you believe your account has been used without your permission.
 
 ## 3. What Sift does
 
 Sift analyzes the photos on your device to group them into events, suggest the best shots, and help you decide which photos to keep or delete. Sift's suggestions are automated and may be wrong. **You make every final decision about which photos to keep, move or delete.**
+
+## 3A. Plans, subscriptions and payments
+
+**Free plan.** Each person may sort up to 250 photos for free, in total. The free allowance belongs to the person, not the account: it is tracked by email address and by device, so deleting an account and signing up again does not reset it. On the free plan, photos from Google Photos must come from the Google account you used to sign up for Sift.
+
+**Paid plans.** Sift Plus and Sift Unlimited are auto-renewing subscriptions sold through the Apple App Store or Google Play, billed monthly or yearly:
+
+- Sift Plus: up to 6,000 photos per yearly billing period, or up to 500 photos per monthly billing period.
+- Sift Unlimited: unlimited photos on the yearly plan, or up to 3,000 photos per monthly billing period.
+
+Unused photo allowance does not carry over to the next period. Prices are shown in the app before you buy and may vary by country and change in the future; if a price goes up, the app store will notify you before it applies to your subscription.
+
+**Billing and renewal.** Payment is charged to your App Store or Google Play account when you confirm the purchase. Your subscription renews automatically at the end of each period at the then-current price unless you cancel at least 24 hours before the period ends. You can manage or cancel your subscription at any time in your App Store or Google Play account settings. Deleting your Sift account does not cancel a subscription.
+
+**Upgrades.** If you move from Sift Plus to Sift Unlimited, the upgrade takes effect right away and the app store charges only the price difference for the rest of your billing period (or credits unused time), according to its rules.
+
+**Refunds.** Purchases are processed by Apple or Google, and refund requests are handled under their refund policies. Except where the law requires otherwise, we do not offer refunds or credits for partial periods.
+
+**Fair use.** You may not get around plan limits, for example by creating multiple accounts, altering the app, or sharing an account. If you do, we may limit or close the accounts involved.
 
 ## 4. Deleting photos and your responsibility for backups
 

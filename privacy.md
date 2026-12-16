@@ -1,6 +1,6 @@
 # Sift Privacy Policy
 
-**Version:** 2026-12-16 · **Effective date:** December 16, 2026
+**Version:** 2026-12-16.2 · **Effective date:** December 16, 2026
 
 Sift is a photo-sorting app for Android and iPhone. It groups your photos by day and event, suggests the best shots, and helps you clear the rest off your phone. This policy explains what Sift does with your information. The short version: **your photos are analyzed on your own phone and are never uploaded to us.** We keep only the small amount of account information listed below, we never sell it, and we do not show ads.
 
@@ -22,6 +22,9 @@ To create a Sift account, we collect:
 - **Your phone number** (optional).
 - **How you sign in**: Google, Apple, or email and password. If you use Google or Apple, we receive your name, email address and an account identifier from them. We never see your Google or Apple password. If you use a password, it is stored only as a secure one-way hash.
 - **Your consent records**: which version of our Terms and Privacy Policy you accepted and when, and whether you opted in to marketing emails or texts and when.
+- **Your plan and usage**: your plan, its billing period and renewal date, and how many photos you have sorted (a number only, never the photos). To protect the free plan from abuse, we keep a one-way, salted hash of your email address and of a device identifier together with your free-photo count. A hash can't be turned back into your email or device ID, and we keep it even after you delete your account so the free allowance isn't reset.
+- **Purchases**: subscriptions are processed by Apple or Google. We never receive your card or payment details. Our subscription provider, RevenueCat, receives your Sift account ID and your purchase records so we can confirm what you've paid for.
+- **Security information**: if you turn on two-step verification, an authenticator secret is stored by our database provider so your codes can be checked. When you choose a new password, the app checks it against known data breaches using Have I Been Pwned's privacy-preserving lookup: only the first 5 characters of a one-way hash of the password are sent, never the password itself.
 
 Face, fingerprint and passcode unlock is handled entirely by your device's operating system. **Sift never receives your face data, fingerprint, or passcode.** The app only learns whether the device confirmed it's you.
 
