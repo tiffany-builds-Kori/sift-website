@@ -83,7 +83,7 @@ You agree to defend, indemnify, and hold harmless the Released Parties from any 
 
 ## 13. Ending your account
 
-You may ask us to delete your account at any time in the app (Account → Account information) or at the "Request account deletion" link at the bottom of our website. We permanently delete your account and the information tied to it within 30 days of your request, and you can cancel during that time by signing in. We keep only a record that the request was made and completed, and records we must keep by law. Deleting your account does not cancel an App Store or Google Play subscription; cancel it in your store settings. We may suspend or end your access if you break these Terms or misuse the Service. Sections 4 and 9 through 15 survive the end of these Terms.
+You may ask us to delete your account at any time in the app (Settings → Account information) or at the "Request account deletion" link at the bottom of our website. We permanently delete your account and the information tied to it within 30 days of your request, and you can cancel during that time by signing in. We keep only a record that the request was made and completed, and records we must keep by law. Deleting your account does not cancel an App Store or Google Play subscription; cancel it in your store settings. We may suspend or end your access if you break these Terms or misuse the Service. Sections 4 and 9 through 15 survive the end of these Terms.
 
 ## 14. Changes to these Terms
 
