@@ -18,13 +18,118 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
- {"@type":"SoftwareApplication","name":"Sift","applicationCategory":"PhotographyApplication","operatingSystem":"Android, iOS",
-  "description":"Sift is a photo organizer that groups your phone's photos by day and event, picks the best shots using on-device AI, learns your taste as you swipe, and frees up storage by clearing the rest.",
-  "url":"https://tiffany-builds-kori.github.io/sift-website/","featureList":["Groups photos by day and event","Picks the best photos automatically","Sorts in the background","Swipe right to keep, left to delete, up if unsure","Turns extra photos into one collage","On-device and private"]},
- {"@type":"Organization","name":"Sift","url":"https://tiffany-builds-kori.github.io/sift-website/","logo":"https://tiffany-builds-kori.github.io/sift-website/favicon.svg"},
- {"@type":"FAQPage","mainEntity":[]}
-]}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Sift",
+   "applicationCategory": "PhotographyApplication",
+   "operatingSystem": "Android, iOS",
+   "description": "Sift is a photo organizer that groups your phone's photos by day and event, picks the best shots using on-device AI, learns your taste as you swipe, and frees up storage by clearing the rest.",
+   "url": "https://tiffany-builds-kori.github.io/sift-website/",
+   "featureList": [
+    "Groups photos by day and event",
+    "Picks the best photos automatically",
+    "Sorts in the background",
+    "Swipe right to keep, left to delete, up if unsure",
+    "Turns extra photos into one collage",
+    "On-device and private"
+   ]
+  },
+  {
+   "@type": "Organization",
+   "name": "Sift",
+   "url": "https://tiffany-builds-kori.github.io/sift-website/",
+   "logo": "https://tiffany-builds-kori.github.io/sift-website/favicon.svg"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I organize thousands of photos on my phone without spending hours?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start by grouping photos by day and event, then keep only the best few from each moment. That turns one overwhelming camera roll into small, finishable piles. Sift does this automatically: it splits each day into events, picks the sharpest shots with open eyes and smiles, and lets you clear an entire event in a few taps instead of judging every photo one by one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I free up storage on my phone without losing memories?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most of the space goes to near-duplicates: bursts, retakes, blurry action shots and screenshots. Removing those usually frees far more room than deleting the photos you love. Sift finds those near-copies for you and can turn the extras from an event into a single collage, so you keep the memory in one small image instead of dozens of full-size files."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to keep the app open while it sorts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Tap Sort and put your phone down. On Android, Sift keeps sorting in the background with the app closed and shows its progress in a notification. On iPhone, Apple decides when apps may work in the background, so Sift continues whenever iOS allows it, most often overnight while your phone is charging, and always picks up where it left off. No computer is needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Sift upload my photos or my kids' photos anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Every photo is analyzed on your own phone. Sift has no server that receives your photos, doesn't sell data, and doesn't show ads. Face detection only checks things like open eyes and smiles; it never identifies who anyone is. The only time a photo leaves your phone is if you choose to save it to your own Google Drive."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will Sift delete my photos without asking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Never. Sift shows you exactly what will be kept and what will be removed, and your phone asks you to confirm before anything is deleted. Photos you never decided on are always kept. Deleted photos go to your phone's Recently Deleted or trash folder first, where you can still restore them for a while."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does Sift choose the best photo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It scores every shot on sharpness, lighting, whether eyes are open, smiles, which way faces are turned, and framing, including whether someone is cut off at the edge. Then it learns from you: every photo you keep or delete teaches it your taste, so its top picks get closer to what you would have chosen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to the photos I'm not sure about?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Swipe up and they go into a \"not sure\" pile that comes back around, up to three times. After that, Sift asks whether you want to keep going, save them to a Google Drive album, or delete them. No more photos stuck in limbo forever."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will deleting photos lower my Google One or iCloud bill?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can, if those photos are also stored in your cloud backup and you remove them there too. Google gives every account 15 GB of free storage shared across Google Photos, Gmail and Drive, and iCloud works similarly, so clearing the duplicates and blurry shots is usually the fastest way to stay under your plan or drop to a smaller one. Moving photos into Google Drive frees your phone but still counts toward the same Google storage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Sift work on iPhone and Android?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Sift is being built for both. Android is in testing now, and iPhone is following close behind. Join early access to be the first to know when it reaches your phone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is Sift different from other photo cleaner apps?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most cleaner apps make you swipe through every single photo. Sift does the hard part first: it groups photos into real events, picks the best shots, and sets aside the near-duplicates, so you only make the decisions that matter. It also learns your taste over time, and all of it happens privately on your phone."
+     }
+    }
+   ]
+  }
+ ]
+}
 </script>
 <style>
 :root{--green:#1e4a3f;--leaf:#2f6f5e;--mint:#ddeee8;--cream:#f7f3ee;--ink:#1f1b16;--muted:#5f574f;--line:#e6ded4;--coral:#e8644a;--sun:#f2b134;--card:#fff}
@@ -228,7 +333,18 @@ h1,h2,h3{line-height:1.08;margin:0}
 </style>
 <section class="faq" id="faq"><div class="wrap">
  <h2>Questions moms ask about too many photos</h2>
- <div id="faqList"></div>
+ <div id="faqList">
+<details open><summary>How do I organize thousands of photos on my phone without spending hours?</summary><div class="a"><p>Start by grouping photos by day and event, then keep only the best few from each moment. That turns one overwhelming camera roll into small, finishable piles. Sift does this automatically: it splits each day into events, picks the sharpest shots with open eyes and smiles, and lets you clear an entire event in a few taps instead of judging every photo one by one.</p></div></details>
+<details><summary>How can I free up storage on my phone without losing memories?</summary><div class="a"><p>Most of the space goes to near-duplicates: bursts, retakes, blurry action shots and screenshots. Removing those usually frees far more room than deleting the photos you love. Sift finds those near-copies for you and can turn the extras from an event into a single collage, so you keep the memory in one small image instead of dozens of full-size files.</p></div></details>
+<details><summary>Do I have to keep the app open while it sorts?</summary><div class="a"><p>No. Tap Sort and put your phone down. On Android, Sift keeps sorting in the background with the app closed and shows its progress in a notification. On iPhone, Apple decides when apps may work in the background, so Sift continues whenever iOS allows it, most often overnight while your phone is charging, and always picks up where it left off. No computer is needed.</p></div></details>
+<details><summary>Does Sift upload my photos or my kids&#x27; photos anywhere?</summary><div class="a"><p>No. Every photo is analyzed on your own phone. Sift has no server that receives your photos, doesn&#x27;t sell data, and doesn&#x27;t show ads. Face detection only checks things like open eyes and smiles; it never identifies who anyone is. The only time a photo leaves your phone is if you choose to save it to your own Google Drive.</p></div></details>
+<details><summary>Will Sift delete my photos without asking?</summary><div class="a"><p>Never. Sift shows you exactly what will be kept and what will be removed, and your phone asks you to confirm before anything is deleted. Photos you never decided on are always kept. Deleted photos go to your phone&#x27;s Recently Deleted or trash folder first, where you can still restore them for a while.</p></div></details>
+<details><summary>How does Sift choose the best photo?</summary><div class="a"><p>It scores every shot on sharpness, lighting, whether eyes are open, smiles, which way faces are turned, and framing, including whether someone is cut off at the edge. Then it learns from you: every photo you keep or delete teaches it your taste, so its top picks get closer to what you would have chosen.</p></div></details>
+<details><summary>What happens to the photos I&#x27;m not sure about?</summary><div class="a"><p>Swipe up and they go into a &quot;not sure&quot; pile that comes back around, up to three times. After that, Sift asks whether you want to keep going, save them to a Google Drive album, or delete them. No more photos stuck in limbo forever.</p></div></details>
+<details><summary>Will deleting photos lower my Google One or iCloud bill?</summary><div class="a"><p>It can, if those photos are also stored in your cloud backup and you remove them there too. Google gives every account 15 GB of free storage shared across Google Photos, Gmail and Drive, and iCloud works similarly, so clearing the duplicates and blurry shots is usually the fastest way to stay under your plan or drop to a smaller one. Moving photos into Google Drive frees your phone but still counts toward the same Google storage.</p></div></details>
+<details><summary>Does Sift work on iPhone and Android?</summary><div class="a"><p>Yes. Sift is being built for both. Android is in testing now, and iPhone is following close behind. Join early access to be the first to know when it reaches your phone.</p></div></details>
+<details><summary>How is Sift different from other photo cleaner apps?</summary><div class="a"><p>Most cleaner apps make you swipe through every single photo. Sift does the hard part first: it groups photos into real events, picks the best shots, and sets aside the near-duplicates, so you only make the decisions that matter. It also learns your taste over time, and all of it happens privately on your phone.</p></div></details>
+</div>
 </div></section>
 
 <style>
@@ -274,40 +390,6 @@ footer a{color:#fff}
 {
 // Paste the Google Apps Script web app URL here (see apps-script/Code.gs).
 const CONTACT_ENDPOINT = '';
-
-const FAQ = [
- ['How do I organize thousands of photos on my phone without spending hours?',
-  ['Start by grouping photos by day and event, then keep only the best few from each moment. That turns one overwhelming camera roll into small, finishable piles. Sift does this automatically: it splits each day into events, picks the sharpest shots with open eyes and smiles, and lets you clear an entire event in a few taps instead of judging every photo one by one.']],
- ['How can I free up storage on my phone without losing memories?',
-  ['Most of the space goes to near-duplicates: bursts, retakes, blurry action shots and screenshots. Removing those usually frees far more room than deleting the photos you love. Sift finds those near-copies for you and can turn the extras from an event into a single collage, so you keep the memory in one small image instead of dozens of full-size files.']],
- ['Do I have to keep the app open while it sorts?',
-  ['No. Tap Sort and put your phone down. On Android, Sift keeps sorting in the background with the app closed and shows its progress in a notification. On iPhone, Apple decides when apps may work in the background, so Sift continues whenever iOS allows it, most often overnight while your phone is charging, and always picks up where it left off. No computer is needed.']],
- ['Does Sift upload my photos or my kids\' photos anywhere?',
-  ['No. Every photo is analyzed on your own phone. Sift has no server that receives your photos, doesn\'t sell data, and doesn\'t show ads. Face detection only checks things like open eyes and smiles; it never identifies who anyone is. The only time a photo leaves your phone is if you choose to save it to your own Google Drive.']],
- ['Will Sift delete my photos without asking?',
-  ['Never. Sift shows you exactly what will be kept and what will be removed, and your phone asks you to confirm before anything is deleted. Photos you never decided on are always kept. Deleted photos go to your phone\'s Recently Deleted or trash folder first, where you can still restore them for a while.']],
- ['How does Sift choose the best photo?',
-  ['It scores every shot on sharpness, lighting, whether eyes are open, smiles, which way faces are turned, and framing, including whether someone is cut off at the edge. Then it learns from you: every photo you keep or delete teaches it your taste, so its top picks get closer to what you would have chosen.']],
- ['What happens to the photos I\'m not sure about?',
-  ['Swipe up and they go into a "not sure" pile that comes back around, up to three times. After that, Sift asks whether you want to keep going, save them to a Google Drive album, or delete them. No more photos stuck in limbo forever.']],
- ['Will deleting photos lower my Google One or iCloud bill?',
-  ['It can, if those photos are also stored in your cloud backup and you remove them there too. Google gives every account 15 GB of free storage shared across Google Photos, Gmail and Drive, and iCloud works similarly, so clearing the duplicates and blurry shots is usually the fastest way to stay under your plan or drop to a smaller one. Moving photos into Google Drive frees your phone but still counts toward the same Google storage.']],
- ['Does Sift work on iPhone and Android?',
-  ['Yes. Sift is being built for both. Android is in testing now, and iPhone is following close behind. Join early access to be the first to know when it reaches your phone.']],
- ['How is Sift different from other photo cleaner apps?',
-  ['Most cleaner apps make you swipe through every single photo. Sift does the hard part first: it groups photos into real events, picks the best shots, and sets aside the near-duplicates, so you only make the decisions that matter. It also learns your taste over time, and all of it happens privately on your phone.']]
-];
-const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('faqList').innerHTML = FAQ.map(([q, a], i) =>
-  `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><div class="a">${a.map(p => `<p>${esc(p)}</p>`).join('')}</div></details>`).join('');
-
-// FAQ structured data for search engines and AI answer engines.
-try {
-  const ld = document.querySelector('script[type="application/ld+json"]');
-  const data = JSON.parse(ld.textContent);
-  data['@graph'].find(n => n['@type'] === 'FAQPage').mainEntity = FAQ.map(([q, a]) => ({'@type':'Question', name:q, acceptedAnswer:{'@type':'Answer', text:a.join(' ')}}));
-  ld.textContent = JSON.stringify(data);
-} catch (e) {}
 
 const form = document.getElementById('contactForm'), msg = document.getElementById('formMsg');
 form.addEventListener('submit', async e => {
