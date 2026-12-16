@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://bwowlxzjnnyuvjkmstog.supabase.co https://api.pwnedpasswords.com; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<title>Reset your Sift password</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f7f3ee;color:#1f1b16;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:24px}
+  main{width:100%;max-width:440px;background:#fff;border:1px solid #e6ded4;border-radius:18px;padding:32px}
+  .brand{font-weight:800;color:#2f6f5e;margin:0 0 12px}
+  h1{font-size:26px;margin:0 0 8px}
+  p{margin:0 0 16px;color:#6e655c}
+  label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}
+  input{width:100%;font:inherit;padding:12px 14px;border:1px solid #e6ded4;border-radius:12px;background:#fff;color:#1f1b16}
+  input:focus{outline:2px solid #2f6f5e;outline-offset:1px}
+  button{margin-top:20px;width:100%;font:inherit;font-weight:600;background:#2f6f5e;color:#fff;border:0;border-radius:14px;padding:14px;cursor:pointer}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  ul{list-style:none;padding:0;margin:12px 0 0;font-size:14px}
+  li{color:#6e655c}
+  li.ok{color:#2f6f5e}
+  .err{color:#b4483a;margin-top:12px}
+  .ok-msg{color:#2f6f5e}
+  [hidden]{display:none!important}
+  a{color:#2f6f5e}
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">Sift</p>
+
+  <!-- 1. Ask for an email -->
+  <section id="request" hidden>
+    <h1>Forgot your password?</h1>
+    <p>Enter the email on your Sift account. We'll email you a button to reset it. The button works once and expires in 10 minutes.</p>
+    <form id="request-form" novalidate>
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <button id="request-btn" type="submit">Email me a reset button</button>
+    </form>
+    <p id="request-done" class="ok-msg" hidden>If that email has a Sift account, a reset button is on its way. Check your inbox (and spam) and tap it within 10 minutes.</p>
+    <p id="request-err" class="err" hidden></p>
+  </section>
+
+  <!-- 2. Two-step verification, when the account has it on -->
+  <section id="mfa" hidden>
+    <h1>Enter your 6-digit code</h1>
+    <p>Your account has two-step verification. Open your authenticator app and enter the code for Sift.</p>
+    <form id="mfa-form" novalidate>
+      <label for="code">Code</label>
+      <input id="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required>
+      <button type="submit">Continue</button>
+    </form>
+    <p id="mfa-err" class="err" hidden></p>
+  </section>
+
+  <!-- 3. New password -->
+  <section id="choose" hidden>
+    <h1>Choose a new password</h1>
+    <p>Resetting for <strong id="who"></strong>.</p>
+    <form id="choose-form" novalidate>
+      <input type="email" id="username" autocomplete="username" hidden>
+      <label for="pw">New password</label>
+      <input id="pw" type="password" autocomplete="new-password" required>
+      <ul id="rules"></ul>
+      <label for="pw2">Type it again</label>
+      <input id="pw2" type="password" autocomplete="new-password" required>
+      <button id="save" type="submit" disabled>Save new password</button>
+    </form>
+    <p id="choose-err" class="err" hidden></p>
+  </section>
+
+  <!-- 4. Done -->
+  <section id="done" hidden>
+    <h1>Password updated</h1>
+    <p>Your old password no longer works, and you've been signed out on every device for safety. We emailed you a confirmation.</p>
+    <p>Open Sift and sign in with your new password.</p>
+  </section>
+
+  <!-- Link expired / used -->
+  <section id="expired" hidden>
+    <h1>That button has expired</h1>
+    <p>Reset buttons work once and only for 10 minutes. Ask for a new one below.</p>
+    <button id="again" type="button">Email me a new reset button</button>
+  </section>
+</main>
+<script type="module" src="reset.js"></script>
+</body>
+</html>
