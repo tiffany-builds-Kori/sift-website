@@ -68,7 +68,8 @@ Sift accounts are for adults 18 and older. Sift is not directed to children, and
 ## 9. Your choices and rights
 
 - You can turn off Sift's photo access at any time in your phone's settings.
-- You can delete your account at any time in the app's account settings. This permanently erases your profile and consent records from our database, except records we must keep by law.
+- You can ask us to delete your account at any time in the app (Account → Account information → Delete my account) or on our website at [Request account deletion](delete-account/). We permanently delete your account and the information tied to it within 30 days of your request; until then you can cancel by signing in and choosing "Keep my account". We keep a record that a deletion was requested and completed (with a one-way hash of your email, not the email itself), and the hashed free-tier counters described above. Deleting your account does not cancel a subscription with Apple or Google.
+- You can change your email address or password in the app. Email changes are confirmed from both your old and new addresses.
 - You can delete everything Sift stored on your phone by uninstalling the app.
 - You can sign out of Google within the app, or remove Sift's access from your Google Account permissions page.
 - You can ask us to access, correct, or delete anything you sent through our contact form. Depending on where you live (for example, California or the European Union), you may have additional rights under local law, and we will honor them.

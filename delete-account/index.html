@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://bwowlxzjnnyuvjkmstog.supabase.co https://api.pwnedpasswords.com; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<title>Delete your Sift account</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f7f3ee;color:#1f1b16;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:24px}
+  main{width:100%;max-width:440px;background:#fff;border:1px solid #e6ded4;border-radius:18px;padding:32px}
+  .brand{font-weight:800;color:#2f6f5e;margin:0 0 12px}
+  h1{font-size:26px;margin:0 0 8px}
+  p{margin:0 0 16px;color:#6e655c}
+  label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}
+  input{width:100%;font:inherit;padding:12px 14px;border:1px solid #e6ded4;border-radius:12px;background:#fff;color:#1f1b16}
+  input:focus{outline:2px solid #2f6f5e;outline-offset:1px}
+  button{margin-top:20px;width:100%;font:inherit;font-weight:600;background:#2f6f5e;color:#fff;border:0;border-radius:14px;padding:14px;cursor:pointer}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  ul{list-style:none;padding:0;margin:12px 0 0;font-size:14px}
+  li{color:#6e655c}
+  li.ok{color:#2f6f5e}
+  .err{color:#b4483a;margin-top:12px}
+  .ok-msg{color:#2f6f5e}
+  [hidden]{display:none!important}
+  a{color:#2f6f5e}
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">Sift</p>
+
+  <section id="request" hidden>
+    <h1>Delete your Sift account</h1>
+    <p>Enter the email on your Sift account. To make sure it's really you, we'll email a button that works once and expires in 10 minutes.</p>
+    <form id="request-form" novalidate>
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <button id="request-btn" type="submit">Email me a confirmation button</button>
+    </form>
+    <p id="request-done" class="ok-msg" hidden>If that email has a Sift account, a confirmation button is on its way. Tap it within 10 minutes.</p>
+    <p id="request-err" class="err" hidden></p>
+    <p style="margin-top:20px;font-size:14px">You can also do this in the app: Account &rarr; Account information &rarr; Delete my account.</p>
+  </section>
+
+  <section id="mfa" hidden>
+    <h1>Enter your 6-digit code</h1>
+    <p>Your account has two-step verification. Open your authenticator app and enter the code for Sift.</p>
+    <form id="mfa-form" novalidate>
+      <label for="code">Code</label>
+      <input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required>
+      <button type="submit">Continue</button>
+    </form>
+    <p id="mfa-err" class="err" hidden></p>
+  </section>
+
+  <section id="confirm" hidden>
+    <h1>Delete <span id="who"></span>?</h1>
+    <p>We'll permanently delete your Sift account and everything tied to it: your name, email, phone number, consent records, plan and usage history. Your photos stay on your phone; Sift never stored them.</p>
+    <p>Deletion happens <strong>30 days</strong> after you confirm. Until then you can change your mind by signing in to Sift and choosing "Keep my account".</p>
+    <p><strong>This doesn't cancel a subscription.</strong> If you pay for Sift, cancel it in your App Store or Google Play account settings too.</p>
+    <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400"><input id="sure" type="checkbox" style="width:auto;margin-top:4px"> I understand my account and information will be permanently deleted.</label>
+    <button id="delete-btn" type="button" disabled style="background:#b4483a">Request account deletion</button>
+    <p id="confirm-err" class="err" hidden></p>
+  </section>
+
+  <section id="pending" hidden>
+    <h1>Deletion scheduled</h1>
+    <p>Your account and information will be permanently deleted on <strong id="when"></strong>. You've been signed out.</p>
+    <p>Changed your mind? Sign in to the Sift app before then and tap "Keep my account".</p>
+  </section>
+
+  <section id="expired" hidden>
+    <h1>That button has expired</h1>
+    <p>Confirmation buttons work once and only for 10 minutes. Ask for a new one below.</p>
+    <button id="again" type="button">Start again</button>
+  </section>
+</main>
+<script type="module" src="delete.js"></script>
+</body>
+</html>
