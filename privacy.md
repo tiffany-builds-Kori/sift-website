@@ -1,0 +1,64 @@
+# Sift Privacy Policy
+
+**Effective date:** December 16, 2026
+
+Sift is a photo-sorting app for Android and iPhone. It groups your photos by day and event, suggests the best shots, and helps you clear the rest off your phone. This policy explains what Sift does with your information. The short version: **your photos are analyzed on your own phone and are never uploaded to us.** We do not run servers that receive your photos, we do not sell data, and we do not show ads.
+
+## 1. Information Sift uses on your device
+
+To sort your photos, Sift needs permission to read the photo library on your phone. With that permission, the app reads, on your device only:
+
+- **Your photos**, to measure sharpness, lighting and framing and to spot near-duplicates.
+- **Photo details** stored with each picture: the date and time it was taken and, if your camera saved it, its location. These are used to group photos into events.
+- **Faces in photos**, to check whether eyes are open, whether someone is smiling, and whether anyone is cut off at the edge of the frame. Sift detects faces but **does not identify who anyone is**, does not create face templates or other biometric identifiers, and does not compare faces across photos.
+
+The results of this analysis (scores, event groups, your keep and delete choices, and the preferences Sift learns from your swipes) are stored in the app's private storage on your phone. **They are never sent to us.** Uninstalling Sift deletes them.
+
+## 2. What we never do
+
+- We do not upload your photos, face data, or analysis results to our servers.
+- We do not sell, rent, or share your information with advertisers or data brokers.
+- We do not use your photos to train artificial intelligence models.
+- We do not include advertising or third-party analytics trackers in the app.
+
+## 3. Deleting photos
+
+Sift never deletes a photo on its own. When you finish reviewing, Sift shows you a summary, and your phone's operating system asks you to confirm before anything is removed. On iPhone, removed photos go to the Recently Deleted album; on Android, they may go to the system trash, depending on your device. You can restore them there for a limited time.
+
+## 4. Optional Google features
+
+Some features are optional and only turn on if you choose them:
+
+- **Add photos from Google Photos.** If you choose this, you sign in with Google and pick photos in Google's own photo picker. Sift receives only the photos you pick, downloads them into the app's private storage to analyze them, and does not access the rest of your Google Photos library.
+- **Save photos to Google Drive.** If you choose this, Sift uploads the photos you selected to a "Sift" folder in your own Google Drive. Sift can only see the files it creates there.
+
+These features use Google sign-in. Your Google sign-in is handled by Google, and Sift does not store your Google password. Sift's use of information received from Google APIs follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements. Data you send to Google is also covered by [Google's Privacy Policy](https://policies.google.com/privacy).
+
+## 5. Our website and contact form
+
+If you contact us through the form on our website, we receive the name, email address, and message you enter. We store them in a private spreadsheet in our Google account and use them only to reply to you and improve Sift. We do not add you to a mailing list unless you ask. You can ask us to delete your message at any time.
+
+Our website is hosted by GitHub Pages, which may keep standard server logs, such as IP addresses, for security. Our website does not use advertising cookies or tracking pixels.
+
+## 6. Children
+
+Sift is a general-audience tool for organizing your own photos and is not directed to children under 13. We do not knowingly collect personal information from children through the app or our website. Photos of children stay on the device of the person who took them, under the same protections as every other photo.
+
+## 7. Your choices and rights
+
+- You can turn off Sift's photo access at any time in your phone's settings.
+- You can delete everything Sift stored by uninstalling the app.
+- You can sign out of Google within the app, or remove Sift's access from your Google Account permissions page.
+- You can ask us to access, correct, or delete anything you sent through our contact form. Depending on where you live (for example, California or the European Union), you may have additional rights under local law, and we will honor them.
+
+## 8. Security
+
+Because your photos and analysis never leave your phone, they are protected by your phone's own security: its lock screen, encryption, and app sandbox. Information sent to Google uses encrypted connections.
+
+## 9. Changes to this policy
+
+If we change this policy, we will update the effective date above and, for significant changes, tell you in the app or on our website before the change takes effect.
+
+## 10. Contact
+
+Questions or requests about privacy can be sent through the contact form on the Sift website.

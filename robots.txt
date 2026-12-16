@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tiffany-builds-kori.github.io/sift-website/sitemap.xml

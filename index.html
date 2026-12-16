@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sift: sort thousands of photos on your phone, automatically | Photo organizer for busy moms</title>
+<meta name="description" content="Too many photos and not enough time or storage? Sift groups your camera roll into real moments, picks the best shots, and clears the rest while you put your phone down. Private, on-device, for Android and iPhone.">
+<link rel="canonical" href="https://tiffany-builds-kori.github.io/sift-website/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sift: your camera roll, sorted while you live your life">
+<meta property="og:description" content="Sift groups thousands of photos into moments, picks the best shots, and frees up storage. Private and on-device.">
+<meta property="og:url" content="https://tiffany-builds-kori.github.io/sift-website/">
+<meta property="og:image" content="https://tiffany-builds-kori.github.io/sift-website/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e4a3f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"SoftwareApplication","name":"Sift","applicationCategory":"PhotographyApplication","operatingSystem":"Android, iOS",
+  "description":"Sift is a photo organizer that groups your phone's photos by day and event, picks the best shots using on-device AI, learns your taste as you swipe, and frees up storage by clearing the rest.",
+  "url":"https://tiffany-builds-kori.github.io/sift-website/","featureList":["Groups photos by day and event","Picks the best photos automatically","Sorts in the background","Swipe right to keep, left to delete, up if unsure","Turns extra photos into one collage","On-device and private"]},
+ {"@type":"Organization","name":"Sift","url":"https://tiffany-builds-kori.github.io/sift-website/","logo":"https://tiffany-builds-kori.github.io/sift-website/favicon.svg"},
+ {"@type":"FAQPage","mainEntity":[]}
+]}
+</script>
+<style>
+:root{--green:#1e4a3f;--leaf:#2f6f5e;--mint:#ddeee8;--cream:#f7f3ee;--ink:#1f1b16;--muted:#5f574f;--line:#e6ded4;--coral:#e8644a;--sun:#f2b134;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--leaf)}
+h1,h2,h3{line-height:1.08;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.btn.main{background:var(--coral);color:#fff}.btn.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--green);color:#fff}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:22px}
+.nav nav{display:flex;gap:22px;align-items:center}
+.nav nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;opacity:.9}
+@media(max-width:720px){.nav nav a:not(.btn){display:none}}
+.nav .btn{min-height:40px;padding:8px 16px;font-size:15px}
+</style>
+<header class="nav"><div class="wrap">
+ <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#e8644a"/><rect x="7" y="9" width="18" height="4" rx="2" fill="#fff"/><rect x="10" y="15" width="12" height="4" rx="2" fill="#fff" opacity=".85"/><rect x="13" y="21" width="6" height="4" rx="2" fill="#fff" opacity=".7"/></svg>Sift</a>
+ <nav><a href="#how">How it works</a><a href="#why">Why Sift</a><a href="#faq">FAQ</a><a class="btn main" href="#contact">Get early access</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--green);color:#fff;padding:56px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:end}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(38px,6vw,64px);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:clamp(18px,2.2vw,21px);max-width:34em;opacity:.92;margin:20px 0 28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.hero .note{font-size:14px;opacity:.75;margin:0 0 56px}
+.hero figure{margin:0;align-self:end}
+.hero svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+</style>
+<section class="hero" id="top"><div class="wrap">
+ <div>
+  <h1>Thousands of photos. No time to sort them. A phone that's always full.</h1>
+  <p class="lead">Sift sorts your camera roll for you. It groups every day into real moments, picks the best shots of each one, and clears the blurry, the blinks and the twelve near-copies, while you put your phone down and get on with your day.</p>
+  <div class="ctas"><a class="btn main" href="#contact">Get early access</a><a class="btn alt" href="#how">See how it works</a></div>
+  <p class="note">Coming to Google Play and the App Store. Your photos are analyzed on your phone and never uploaded to us.</p>
+ </div>
+ <figure aria-label="Illustration: a phone showing Sift's sorted events, a wrestling meet and a birthday party, with top picks marked">
+  <svg viewBox="0 0 520 470" role="img">
+   <title>Sift sorting a day of photos into two events with top picks</title>
+   <circle cx="380" cy="150" r="120" fill="#2f6f5e"/>
+   <g transform="rotate(-8 120 330)"><rect x="18" y="250" width="150" height="190" rx="14" fill="#fff" opacity=".18"/><rect x="40" y="270" width="150" height="190" rx="14" fill="#fff" opacity=".28"/></g>
+   <rect x="130" y="40" width="260" height="470" rx="40" fill="#111"/>
+   <rect x="142" y="52" width="236" height="460" rx="30" fill="#f7f3ee"/>
+   <text x="162" y="92" font-family="Figtree,sans-serif" font-weight="800" font-size="18" fill="#1f1b16">Saturday</text>
+   <text x="162" y="112" font-family="Figtree,sans-serif" font-size="12" fill="#6e655c">2 events · 26 photos</text>
+   <g font-family="Figtree,sans-serif">
+    <rect x="156" y="126" width="208" height="128" rx="16" fill="#fff"/>
+    <text x="170" y="150" font-weight="700" font-size="14" fill="#1f1b16">Wrestling meet</text><text x="170" y="167" font-size="11" fill="#6e655c">9:02 – 9:40 AM · 12 photos</text>
+    <rect x="170" y="178" width="56" height="62" rx="8" fill="#c9332f"/><circle cx="198" cy="200" r="11" fill="#f1c9a5"/><rect x="186" y="212" width="24" height="22" rx="10" fill="#3b6fd8"/>
+    <rect x="232" y="178" width="56" height="62" rx="8" fill="#c9332f" opacity=".55"/><rect x="294" y="178" width="56" height="62" rx="8" fill="#c9332f" opacity=".35"/>
+    <circle cx="219" cy="186" r="9" fill="#2f6f5e"/><path d="M215 186l3 3 5-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <rect x="156" y="266" width="208" height="128" rx="16" fill="#fff"/>
+    <text x="170" y="290" font-weight="700" font-size="14" fill="#1f1b16">Birthday party</text><text x="170" y="307" font-size="11" fill="#6e655c">3:10 – 4:30 PM · 14 photos</text>
+    <rect x="170" y="318" width="56" height="62" rx="8" fill="#fbe3ea"/><circle cx="184" cy="332" r="7" fill="#f2b134"/><circle cx="212" cy="330" r="7" fill="#d84a6b"/><circle cx="198" cy="350" r="10" fill="#d9a27c"/><rect x="187" y="360" width="22" height="18" rx="9" fill="#3aa17e"/>
+    <rect x="232" y="318" width="56" height="62" rx="8" fill="#fbe3ea"/><circle cx="260" cy="348" r="10" fill="#a8714f"/><rect x="249" y="358" width="22" height="20" rx="9" fill="#7b5bd6"/>
+    <rect x="294" y="318" width="56" height="62" rx="8" fill="#fbe3ea" opacity=".5"/>
+    <circle cx="219" cy="326" r="9" fill="#2f6f5e"/><path d="M215 326l3 3 5-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="281" cy="326" r="9" fill="#2f6f5e"/><path d="M277 326l3 3 5-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <rect x="156" y="408" width="208" height="46" rx="14" fill="#2f6f5e"/><text x="260" y="436" text-anchor="middle" font-weight="700" font-size="14" fill="#fff">3.1 GB freed today</text>
+   </g>
+   <g font-family="Figtree,sans-serif"><rect x="370" y="250" width="138" height="58" rx="14" fill="#e8644a"/><text x="384" y="275" font-weight="800" font-size="14" fill="#fff">Sorting…</text><text x="384" y="294" font-size="12" fill="#fff">Phone in your pocket</text></g>
+  </svg>
+ </figure>
+</div></section>
+
+<style>
+.pain{padding:72px 0;background:#fff}
+.pain h2{font-size:clamp(28px,4vw,42px);max-width:22em}
+.pain .intro{max-width:42em;color:var(--muted);margin:14px 0 36px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.stat b{display:block;font-size:clamp(40px,5vw,56px);line-height:1;color:var(--coral);font-weight:800}
+.stat p{margin:8px 0 4px;font-weight:600}
+.stat small{color:var(--muted);font-size:13px}
+.quotes{margin-top:44px;padding:24px;background:var(--cream);border-radius:18px;max-width:46em}
+.quotes p{margin:0 0 8px;font-weight:600}.quotes ul{margin:0;padding-left:20px}.quotes li{margin:4px 0}
+</style>
+<section class="pain" id="why"><div class="wrap">
+ <h2>You love every one of those photos. You just don't have 45 hours to sort them.</h2>
+ <p class="intro">Moms take more photos than anyone, and nobody hands you the time to deal with them. So they pile up: the burst of twelve near-identical shots, the screenshots, the blurry action photos, until the phone says "storage full" right as the candles get lit. Then comes the monthly cloud bill. You're not disorganized. The problem just grew faster than any person can keep up with.</p>
+ <div class="stats">
+  <div class="stat"><b>76%</b><p>of parents have run out of phone storage from photos and videos of their kids</p><small><a href="https://hcmmlaw.com/blog/2016/05/07/photos-protect-mothers-day" rel="noopener">MiMedia survey of 1,000 parents</a></small></div>
+  <div class="stat"><b>54%</b><p>of parents have tried to organize their photo library and given up</p><small><a href="https://everpresent.com/truth-about-parents-and-digital-photos/" rel="noopener">EverPresent survey of 400 parents</a></small></div>
+  <div class="stat"><b>45 hrs</b><p>is how long parents expect it would take to organize their photo backlog</p><small><a href="https://everpresent.com/truth-about-parents-and-digital-photos/" rel="noopener">EverPresent survey of 400 parents</a></small></div>
+  <div class="stat"><b>80%</b><p>of people have photos on their phone they haven't looked at since the day they took them</p><small><a href="https://www.deseret.com/u-s-world/2023/7/19/23800381/photos-camera-roll-social-media-survey-average-pictures-taken-daily" rel="noopener">Mixbook survey</a></small></div>
+ </div>
+ <div class="quotes">
+  <p>The same three feelings come up again and again when moms talk about their camera rolls:</p>
+  <ul>
+   <li><b>Guilt</b> about the photos that never made it into an album.</li>
+   <li><b>Dread</b> every time the phone says storage is full.</li>
+   <li><b>Overwhelm</b> at a number so big there's no obvious place to start.</li>
+  </ul>
+ </div>
+</div></section>
+
+<style>
+.how{padding:72px 0;background:var(--cream)}
+.how h2{font-size:clamp(28px,4vw,42px)}
+.how .intro{max-width:40em;color:var(--muted);margin:14px 0 36px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;position:relative}
+@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}}
+.card{background:#fff;border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card svg{width:100%;height:auto;border-radius:14px;display:block}
+.card h3{font-size:22px}
+.card .step{font-weight:800;color:var(--coral);font-size:15px}
+.card p{margin:0;color:var(--muted)}
+</style>
+<section class="how" id="how"><div class="wrap">
+ <h2>How Sift works: connect, tap Sort, walk away.</h2>
+ <p class="intro">No folders to set up, no hours of scrolling, and no laptop needed. Sift does the heavy lifting on your phone, then hands you a short list of decisions.</p>
+ <div class="cards">
+  <article class="card">
+   <svg viewBox="0 0 320 200" role="img" aria-label="Photos from your phone and Google Photos flowing into Sift"><title>Connect your photos</title>
+    <rect width="320" height="200" fill="#ddeee8"/>
+    <g><rect x="24" y="40" width="70" height="88" rx="10" fill="#fff"/><rect x="32" y="48" width="54" height="40" rx="6" fill="#9cc6ec"/><rect x="32" y="94" width="40" height="6" rx="3" fill="#e6ded4"/><rect x="32" y="106" width="30" height="6" rx="3" fill="#e6ded4"/></g>
+    <g transform="rotate(-8 70 120)"><rect x="40" y="100" width="70" height="80" rx="10" fill="#fff"/><rect x="48" y="108" width="54" height="40" rx="6" fill="#fbe3ea"/></g>
+    <path d="M128 100h50" stroke="#2f6f5e" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/><path d="M172 88l14 12-14 12" fill="none" stroke="#2f6f5e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="202" y="44" width="96" height="112" rx="24" fill="#e8644a"/><rect x="222" y="74" width="56" height="10" rx="5" fill="#fff"/><rect x="230" y="92" width="40" height="10" rx="5" fill="#fff" opacity=".85"/><rect x="238" y="110" width="24" height="10" rx="5" fill="#fff" opacity=".7"/>
+   </svg>
+   <span class="step">Step 1</span><h3>Connect your photos</h3>
+   <p>Let Sift read your phone's camera roll, or pick albums from Google Photos. Sift looks at the last month, the last year, or everything, whichever you choose.</p>
+  </article>
+  <article class="card">
+   <svg viewBox="0 0 320 200" role="img" aria-label="A phone face down on a nightstand while Sift sorts in the background"><title>Tap Sort and put your phone down</title>
+    <rect width="320" height="200" fill="#1e4a3f"/>
+    <circle cx="260" cy="44" r="18" fill="#f2b134"/><circle cx="268" cy="38" r="16" fill="#1e4a3f"/>
+    <rect x="30" y="150" width="260" height="14" rx="4" fill="#8a5a3c"/>
+    <rect x="90" y="128" width="140" height="22" rx="8" fill="#111"/><rect x="100" y="134" width="120" height="10" rx="5" fill="#2f6f5e"/>
+    <rect x="92" y="62" width="136" height="50" rx="14" fill="#fff"/><circle cx="114" cy="87" r="10" fill="#e8644a"/>
+    <rect x="132" y="76" width="80" height="8" rx="4" fill="#1f1b16"/><rect x="132" y="90" width="58" height="6" rx="3" fill="#6e655c"/>
+    <rect x="132" y="100" width="80" height="5" rx="2.5" fill="#e6ded4"/><rect x="132" y="100" width="52" height="5" rx="2.5" fill="#2f6f5e"/>
+   </svg>
+   <span class="step">Step 2</span><h3>Tap Sort, then go live your life</h3>
+   <p>Sift groups every day into real moments and scores every shot for sharpness, light, open eyes, smiles and framing. On Android it keeps working with the app closed. On iPhone it picks up where it left off, including overnight while your phone charges.</p>
+  </article>
+  <article class="card">
+   <svg viewBox="0 0 320 200" role="img" aria-label="Swiping through photos: keep, not sure, delete, and a collage of extras"><title>Keep the best, clear the rest</title>
+    <rect width="320" height="200" fill="#fbe3ea"/>
+    <g transform="rotate(-10 110 100)"><rect x="70" y="40" width="80" height="110" rx="12" fill="#fff"/><rect x="78" y="48" width="64" height="70" rx="8" fill="#f2b134"/><circle cx="110" cy="80" r="14" fill="#d9a27c"/></g>
+    <g transform="rotate(8 170 100)"><rect x="136" y="36" width="84" height="116" rx="12" fill="#fff"/><rect x="144" y="44" width="68" height="76" rx="8" fill="#9cc6ec"/><circle cx="178" cy="78" r="15" fill="#a8714f"/></g>
+    <rect x="228" y="56" width="70" height="70" rx="10" fill="#fff"/><rect x="234" y="62" width="27" height="27" rx="4" fill="#3b6fd8"/><rect x="265" y="62" width="27" height="27" rx="4" fill="#d84a6b"/><rect x="234" y="93" width="27" height="27" rx="4" fill="#3aa17e"/><rect x="265" y="93" width="27" height="27" rx="4" fill="#f2b134"/>
+    <g font-family="Figtree,sans-serif" font-weight="800" font-size="13"><circle cx="70" cy="172" r="16" fill="#fff" stroke="#b4483a" stroke-width="3"/><text x="70" y="177" text-anchor="middle" fill="#b4483a">✕</text>
+     <circle cx="130" cy="172" r="16" fill="#fff" stroke="#c98a2b" stroke-width="3"/><text x="130" y="177" text-anchor="middle" fill="#c98a2b">?</text>
+     <circle cx="190" cy="172" r="16" fill="#fff" stroke="#2f6f5e" stroke-width="3"/><text x="190" y="177" text-anchor="middle" fill="#2f6f5e">✓</text>
+     <text x="263" y="146" text-anchor="middle" fill="#1f1b16" font-size="12">1 collage</text></g>
+   </svg>
+   <span class="step">Step 3</span><h3>Keep the best, clear the rest</h3>
+   <p>Tap the top picks you love. If you want, swipe the rest: right to keep, left to delete, up if you're not sure. Extras can become one small collage, so the moment stays and the storage comes back. Nothing is deleted until you say so.</p>
+  </article>
+ </div>
+</div></section>
+
+<style>
+.diff{padding:72px 0;background:var(--green);color:#fff}
+.diff .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:860px){.diff .wrap{grid-template-columns:minmax(0,1fr)}}
+.diff h2{font-size:clamp(28px,4vw,42px)}
+.diff ul{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.diff li{padding-left:34px;position:relative}
+.diff li::before{content:"";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:var(--coral)}
+.diff li b{display:block;font-size:18px}
+.diff p{opacity:.9}
+</style>
+<section class="diff"><div class="wrap">
+ <div>
+  <h2>Not another swipe-every-photo app.</h2>
+  <p>Most cleaner apps make you judge 7,000 photos one at a time. Sift does the judging first, so you only make the decisions that matter.</p>
+ </div>
+ <ul>
+  <li><b>It knows the meet from the party</b>Photos are grouped by day, then split into separate events by time and place, so the morning wrestling meet and the afternoon birthday never blur together.</li>
+  <li><b>It picks the keepers for you</b>Sharp, eyes open, smiling, nobody cut off. Only the best of each burst makes the list.</li>
+  <li><b>It learns your taste</b>Love candids over posed smiles? Every keep and delete teaches Sift what you like.</li>
+  <li><b>Your photos never leave your phone</b>All the analysis happens on your device. No uploads, no ads, no selling your family's photos.</li>
+ </ul>
+</div></section>
+
+<style>
+.faq{padding:72px 0;background:#fff}
+.faq h2{font-size:clamp(28px,4vw,42px);margin-bottom:28px}
+.faq details{border-top:1px solid var(--line);padding:18px 0}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--coral);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq summary::-webkit-details-marker{display:none}
+.faq .a{max-width:48em;color:var(--muted);margin-top:10px}
+.faq .a p{margin:0 0 10px}
+</style>
+<section class="faq" id="faq"><div class="wrap">
+ <h2>Questions moms ask about too many photos</h2>
+ <div id="faqList"></div>
+</div></section>
+
+<style>
+.contact{padding:72px 0;background:var(--cream)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact h2{font-size:clamp(28px,4vw,42px)}
+form{background:#fff;border-radius:22px;padding:24px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+textarea{min-height:130px;resize:vertical}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#formMsg{margin:0;font-weight:600}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+ <div>
+  <h2>Get early access, or just say hi.</h2>
+  <p>Sift is in testing on Android now, with iPhone close behind. Leave your email to be one of the first moms to try it, or send any question. A real person reads every message.</p>
+  <p><a href="https://docs.google.com/document/d/1wnD2EHLef6JviHd6lG55VrWD6POyS6AbrOfNm3bVhuQ/view">Read our privacy policy</a></p>
+ </div>
+ <form id="contactForm" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Email<input name="email" type="email" autocomplete="email" required></label>
+  <label>What's this about?<select name="topic"><option>Early access</option><option>A question</option><option>Press</option><option>Partnership</option><option>Something else</option></select></label>
+  <label>Message<textarea name="message" required placeholder="Android or iPhone? How many photos are you sitting on?"></textarea></label>
+  <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <button class="btn main" type="submit">Send</button>
+  <p id="formMsg" role="status"></p>
+ </form>
+</div></section>
+
+<style>
+footer{background:var(--green);color:#fff;padding:32px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#fff}
+</style>
+<footer><div class="wrap">
+ <span>© 2026 Sift. Made for moms with full phones and full lives.</span>
+ <span><a href="https://docs.google.com/document/d/1wnD2EHLef6JviHd6lG55VrWD6POyS6AbrOfNm3bVhuQ/view">Privacy policy</a> · <a href="#contact">Contact</a></span>
+</div></footer>
+
+<script>
+{
+// Paste the Google Apps Script web app URL here (see apps-script/Code.gs).
+const CONTACT_ENDPOINT = '';
+
+const FAQ = [
+ ['How do I organize thousands of photos on my phone without spending hours?',
+  ['Start by grouping photos by day and event, then keep only the best few from each moment. That turns one overwhelming camera roll into small, finishable piles. Sift does this automatically: it splits each day into events, picks the sharpest shots with open eyes and smiles, and lets you clear an entire event in a few taps instead of judging every photo one by one.']],
+ ['How can I free up storage on my phone without losing memories?',
+  ['Most of the space goes to near-duplicates: bursts, retakes, blurry action shots and screenshots. Removing those usually frees far more room than deleting the photos you love. Sift finds those near-copies for you and can turn the extras from an event into a single collage, so you keep the memory in one small image instead of dozens of full-size files.']],
+ ['Do I have to keep the app open while it sorts?',
+  ['No. Tap Sort and put your phone down. On Android, Sift keeps sorting in the background with the app closed and shows its progress in a notification. On iPhone, Apple decides when apps may work in the background, so Sift continues whenever iOS allows it, most often overnight while your phone is charging, and always picks up where it left off. No computer is needed.']],
+ ['Does Sift upload my photos or my kids\' photos anywhere?',
+  ['No. Every photo is analyzed on your own phone. Sift has no server that receives your photos, doesn\'t sell data, and doesn\'t show ads. Face detection only checks things like open eyes and smiles; it never identifies who anyone is. The only time a photo leaves your phone is if you choose to save it to your own Google Drive.']],
+ ['Will Sift delete my photos without asking?',
+  ['Never. Sift shows you exactly what will be kept and what will be removed, and your phone asks you to confirm before anything is deleted. Photos you never decided on are always kept. Deleted photos go to your phone\'s Recently Deleted or trash folder first, where you can still restore them for a while.']],
+ ['How does Sift choose the best photo?',
+  ['It scores every shot on sharpness, lighting, whether eyes are open, smiles, which way faces are turned, and framing, including whether someone is cut off at the edge. Then it learns from you: every photo you keep or delete teaches it your taste, so its top picks get closer to what you would have chosen.']],
+ ['What happens to the photos I\'m not sure about?',
+  ['Swipe up and they go into a "not sure" pile that comes back around, up to three times. After that, Sift asks whether you want to keep going, save them to a Google Drive album, or delete them. No more photos stuck in limbo forever.']],
+ ['Will deleting photos lower my Google One or iCloud bill?',
+  ['It can, if those photos are also stored in your cloud backup and you remove them there too. Google gives every account 15 GB of free storage shared across Google Photos, Gmail and Drive, and iCloud works similarly, so clearing the duplicates and blurry shots is usually the fastest way to stay under your plan or drop to a smaller one. Moving photos into Google Drive frees your phone but still counts toward the same Google storage.']],
+ ['Does Sift work on iPhone and Android?',
+  ['Yes. Sift is being built for both. Android is in testing now, and iPhone is following close behind. Join early access to be the first to know when it reaches your phone.']],
+ ['How is Sift different from other photo cleaner apps?',
+  ['Most cleaner apps make you swipe through every single photo. Sift does the hard part first: it groups photos into real events, picks the best shots, and sets aside the near-duplicates, so you only make the decisions that matter. It also learns your taste over time, and all of it happens privately on your phone.']]
+];
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('faqList').innerHTML = FAQ.map(([q, a], i) =>
+  `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><div class="a">${a.map(p => `<p>${esc(p)}</p>`).join('')}</div></details>`).join('');
+
+// FAQ structured data for search engines and AI answer engines.
+try {
+  const ld = document.querySelector('script[type="application/ld+json"]');
+  const data = JSON.parse(ld.textContent);
+  data['@graph'].find(n => n['@type'] === 'FAQPage').mainEntity = FAQ.map(([q, a]) => ({'@type':'Question', name:q, acceptedAnswer:{'@type':'Answer', text:a.join(' ')}}));
+  ld.textContent = JSON.stringify(data);
+} catch (e) {}
+
+const form = document.getElementById('contactForm'), msg = document.getElementById('formMsg');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const fd = new FormData(form);
+  if (!fd.get('email') || !/^\S+@\S+\.\S+$/.test(fd.get('email')) || !String(fd.get('message')).trim()) {
+    msg.textContent = 'Please add your email and a message.'; return;
+  }
+  if (!CONTACT_ENDPOINT) { msg.textContent = 'Our contact form is being connected. Please try again later today.'; return; }
+  fd.append('page', location.href);
+  const btn = form.querySelector('button'); btn.disabled = true; msg.textContent = 'Sending…';
+  try {
+    await fetch(CONTACT_ENDPOINT, {method: 'POST', mode: 'no-cors', body: new URLSearchParams(fd)});
+    form.reset(); msg.textContent = 'Thank you! We got your message and will reply by email.';
+  } catch (err) {
+    msg.textContent = 'That didn\'t go through. Please check your connection and try again.';
+  } finally { btn.disabled = false; }
+});
+}
+</script>
+</body>
+</html>

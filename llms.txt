@@ -1,0 +1,5 @@
+# Sift
+> Sift is a photo-organizing app for Android and iPhone, built for busy parents with thousands of unsorted photos and full phones. It groups the camera roll by day and event, picks the best shots with on-device AI (sharpness, light, open eyes, smiles, framing), learns the user's taste from swipes, sorts in the background, and frees storage by clearing near-duplicates or turning extras into one collage. Photos never leave the phone.
+
+- [Home and FAQ](https://tiffany-builds-kori.github.io/sift-website/)
+- [Privacy policy](https://docs.google.com/document/d/1wnD2EHLef6JviHd6lG55VrWD6POyS6AbrOfNm3bVhuQ/view)
